@@ -1,4 +1,4 @@
-import { profile, experience, coursework } from "../data";
+import { profile, experience, coursework, languages } from "../data";
 
 export default function Resume() {
   return (
@@ -6,14 +6,23 @@ export default function Resume() {
       <h2 className="section-title">Resume / CV</h2>
       <div className="resume-grid">
         <div className="card">
-          <h3>Academic Info</h3>
-          <p><strong>CGPA:</strong> {profile.cgpa}</p>
-          <p><strong>College:</strong> {profile.college}</p>
-          <p><strong>Branch:</strong> {profile.branch}</p>
-          <p><strong>Year:</strong> {profile.year}</p>
+          <h3>Education</h3>
+          <div style={{ marginBottom: "1rem" }}>
+            <p><strong>{profile.college}</strong></p>
+            <p className="muted">B.Tech, {profile.branch} &bull; {profile.year}</p>
+            <p className="highlight">CGPA: {profile.cgpa} (through 4th Semester)</p>
+          </div>
+          <div style={{ marginBottom: "1rem" }}>
+            <p><strong>Sri Vijay Vidyalaya Matric Higher Secondary School</strong></p>
+            <p className="muted">Class XII &bull; Jul 2022 – Apr 2024 &bull; Hosur, Tamil Nadu</p>
+          </div>
           <h4 style={{ marginTop: "1rem" }}>Relevant Coursework</h4>
           <ul className="plain-list">
             {coursework.map((c) => <li key={c}>{c}</li>)}
+          </ul>
+          <h4 style={{ marginTop: "1rem" }}>Languages</h4>
+          <ul className="plain-list">
+            {languages.map((l) => <li key={l.lang}>{l.lang} — {l.level}</li>)}
           </ul>
         </div>
         <div className="card">
@@ -30,7 +39,7 @@ export default function Resume() {
       </div>
       <div style={{ textAlign: "center", marginTop: "2rem" }}>
         <a href={profile.resumeLink} download className="btn">
-          ⬇ Download Resume (PDF)
+          ⬇ Download Resume (DOCX)
         </a>
       </div>
     </section>

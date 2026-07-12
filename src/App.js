@@ -22,7 +22,7 @@ function App() {
       <Profiles />
       <Contact />
       <footer className="footer">
-        <p>© 2025 Jayanth R · Built with React</p>
+        <p>© 2026 Jayanth R · Built with React</p>
       </footer>
     </div>
   );

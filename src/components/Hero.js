@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { profile } from "../data";
 
-const roles = ["Full Stack Developer", "IT Student"];
+const roles = ["Full-Stack Developer", "Spring Boot & React", "Java Developer", "DSA Enthusiast"];
 
 export default function Hero() {
   const [roleIndex, setRoleIndex] = useState(0);
@@ -32,7 +32,7 @@ export default function Hero() {
           <span>{displayed}</span><span className="cursor">|</span>
         </p>
         <p className="hero-sub">{profile.branch} &bull; {profile.college}</p>
-        <p className="hero-sub">{profile.year}</p>
+        <p className="hero-sub">{profile.year} &bull; CGPA: {profile.cgpa}</p>
         <div className="hero-tags">
           {profile.interests.map((i) => <span key={i} className="tag">{i}</span>)}
         </div>
