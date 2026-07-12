@@ -7,7 +7,7 @@ export const profile = {
   summary:
     "Full-stack developer with hands-on experience building secure, production-style web applications using Java, Spring Boot, React, and MySQL. Skilled in REST API design, JWT authentication, and relational database modeling. Strong foundation in OOP and data structures & algorithms; seeking a software engineering role to contribute to a development team.",
   email: "jayanthrajesh139@gmail.com",
-  phone: "+91 9876543210",
+  phone: "+91 6374378807",
   location: "Hosur, Tamil Nadu, India",
   linkedin: "https://www.linkedin.com/in/jayanth-r-6ab437326",
   github: "https://github.com/jayanthsuhasrajesh-ui",
