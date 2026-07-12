@@ -11,7 +11,10 @@ import Contact from "./components/Contact";
 
 function App() {
   return (
-    <div className="app">
+    <div
+      className="app"
+      style={{ backgroundImage: `url(${process.env.PUBLIC_URL}/wallpaper.jpg)` }}
+    >
       <Navbar />
       <Hero />
       <Resume />
