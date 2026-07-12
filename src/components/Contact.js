@@ -11,7 +11,7 @@ export default function Contact() {
   const [form, setForm]       = useState({ name: "", email: "", message: "" });
   const [status, setStatus]   = useState("idle"); // idle | sending | success | error
 
-  const handleChange = (e) => setForm({ ...form, [e.target.name]: e.target.value });
+
 
   const handleSubmit = (e) => {
     e.preventDefault();
