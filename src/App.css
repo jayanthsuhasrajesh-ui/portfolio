@@ -49,10 +49,7 @@ a {
 .app {
   min-height: 100vh;
   position: relative;
-  background-image: radial-gradient(rgba(10, 20, 32, 0.75), rgba(10, 20, 32, 0.95)), url('../public/wallpaper.jpg');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
+  background: radial-gradient(circle at 50% 20%, #0d1726 0%, #070d18 100%);
 }
 
 .wrap {
@@ -63,7 +60,20 @@ a {
   z-index: 2;
 }
 
-/* ── Background Canvas & Grid Overlay ── */
+/* ── Background Video, Canvas & Grid Overlay ── */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: 0;
+  opacity: 0.35;
+  pointer-events: none;
+  filter: contrast(1.1) brightness(0.9);
+}
+
 #bg-canvas {
   position: fixed;
   top: 0;
