@@ -2,10 +2,10 @@ export const profile = {
   name: "Jayanth R",
   branch: "Information Technology",
   college: "Sri Krishna College of Engineering and Technology",
-  year: "2nd Year (Sep 2024 – Jun 2028)",
+  year: "3nd Year (Sep 2024 – Jun 2028)",
   interests: ["Full Stack Development", "Java & Spring Boot", "DSA & Problem Solving"],
   summary:
-    "Full-stack developer with hands-on experience building secure, production-style web applications using Java, Spring Boot, React, and MySQL. Skilled in REST API design, JWT authentication, and relational database modeling. Strong foundation in OOP and data structures & algorithms; seeking a software engineering role to contribute to a development team.",
+    "Full-stack web developer with hands-on experience building secure, production-style web applications using React, Java Spring Boot, and MySQL. Skilled in REST API design, JWT authentication, and relational database modeling. Backed by a strong foundation in C++, object-oriented programming, and data structures & algorithms. Seeking a software engineering role to contribute to a development team and build reliable, scalable web applications.",
   email: "jayanthrajesh139@gmail.com",
   phone: "+91 6374378807",
   location: "Hosur, Tamil Nadu, India",
@@ -14,6 +14,7 @@ export const profile = {
   photo: "/profile.jpg",
   cgpa: "8.11 / 10",
   resumeLink: "/Jayanth_R_Resume_Updated.docx",
+  cvLink: "/Jayanth_R_Resume_Updated.docx",
 };
 
 export const skills = {
@@ -168,13 +169,13 @@ export const certifications = [
 ];
 
 export const achievements = [
-  { title: "LeetCode", desc: "282 problems solved (246 Easy, 36 Medium) — 508 submissions in the past year, 16-day max streak." },
+  { title: "LeetCode", desc: "500 problems solved (332 Easy, 157 Medium, 11 Hard) — 1079 submissions in the past year, 16-day max streak." },
 ];
 
 export const profiles = [
   { name: "GitHub", url: "https://github.com/jayanthsuhasrajesh-ui", stat: "Active repos" },
   { name: "LinkedIn", url: "https://www.linkedin.com/in/jayanth-r-6ab437326", stat: "Connect with me" },
-  { name: "LeetCode", url: "https://leetcode.com/u/jayanth_problem_solver/", stat: "282 problems solved" },
+  { name: "LeetCode", url: "https://leetcode.com/u/jayanth_problem_solver/", stat: "500 problems solved" },
 ];
 
 export const coursework = [

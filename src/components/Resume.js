@@ -1,46 +1,53 @@
-import { profile, experience, coursework, languages } from "../data";
+import { profile, coursework, languages } from "../data";
 
 export default function Resume() {
   return (
-    <section id="resume" className="section">
-      <h2 className="section-title">Resume / CV</h2>
-      <div className="resume-grid">
-        <div className="card">
-          <h3>Education</h3>
-          <div style={{ marginBottom: "1rem" }}>
-            <p><strong>{profile.college}</strong></p>
-            <p className="muted">B.Tech, {profile.branch} &bull; {profile.year}</p>
-            <p className="highlight">CGPA: {profile.cgpa} (through 4th Semester)</p>
-          </div>
-          <div style={{ marginBottom: "1rem" }}>
-            <p><strong>Sri Vijay Vidyalaya Matric Higher Secondary School</strong></p>
-            <p className="muted">Class XII &bull; Jul 2022 – Apr 2024 &bull; Hosur, Tamil Nadu</p>
-          </div>
-          <h4 style={{ marginTop: "1rem" }}>Relevant Coursework</h4>
-          <ul className="plain-list">
-            {coursework.map((c) => <li key={c}>{c}</li>)}
-          </ul>
-          <h4 style={{ marginTop: "1rem" }}>Languages</h4>
-          <ul className="plain-list">
-            {languages.map((l) => <li key={l.lang}>{l.lang} — {l.level}</li>)}
-          </ul>
-        </div>
-        <div className="card">
-          <h3>Internship</h3>
-          {experience.map((e) => (
-            <div key={e.company}>
-              <p><strong>{e.role}</strong> @ {e.company}</p>
-              <p className="muted">{e.duration}</p>
-              <p>{e.work}</p>
-              <p className="highlight">{e.achievement}</p>
+    <section id="resume">
+      <div className="wrap">
+        <div className="idx">01 &middot; resume</div>
+        <h2 className="section-title">Education & background</h2>
+        <div className="resume-col">
+          <div className="card" style={{ padding: "28px" }}>
+            <div className="col-label">education</div>
+            <div className="timeline-item">
+              <div className="period">Sep 2024 &mdash; Jun 2028</div>
+              <h3>B.Tech, {profile.branch}</h3>
+              <div className="org">{profile.college}</div>
+              <p>CGPA: {profile.cgpa} (through 4th Semester)</p>
             </div>
-          ))}
+            <div className="timeline-item">
+              <div className="period">Jul 2022 &mdash; Apr 2024</div>
+              <h3>Higher Secondary (Class XII)</h3>
+              <div className="org">Sri Vijay Vidyalaya Matric Higher Secondary School</div>
+              <p>Hosur, Tamil Nadu</p>
+            </div>
+          </div>
+
+          <div className="card" style={{ padding: "28px" }}>
+            <div className="col-label">relevant coursework & languages</div>
+            <h4 style={{ color: "var(--text)", fontSize: "14px", marginBottom: "12px" }}>
+              Core Subjects
+            </h4>
+            <div className="chip-row" style={{ marginBottom: "24px" }}>
+              {coursework.map((c) => (
+                <span key={c} className="chip">
+                  {c}
+                </span>
+              ))}
+            </div>
+
+            <h4 style={{ color: "var(--text)", fontSize: "14px", marginBottom: "12px" }}>
+              Languages Spoken
+            </h4>
+            <div className="chip-row">
+              {languages.map((l) => (
+                <span key={l.lang} className="chip" style={{ color: "var(--amber)", borderColor: "rgba(255,184,77,0.25)" }}>
+                  {l.lang} &mdash; {l.level}
+                </span>
+              ))}
+            </div>
+          </div>
         </div>
-      </div>
-      <div style={{ textAlign: "center", marginTop: "2rem" }}>
-        <a href={profile.resumeLink} download className="btn">
-          ⬇ Download Resume (DOCX)
-        </a>
       </div>
     </section>
   );

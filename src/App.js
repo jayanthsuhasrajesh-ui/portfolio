@@ -1,5 +1,7 @@
 import "./App.css";
+import BackgroundCanvas from "./components/BackgroundCanvas";
 import Navbar from "./components/Navbar";
+import Dock from "./components/Dock";
 import Hero from "./components/Hero";
 import Resume from "./components/Resume";
 import Skills from "./components/Skills";
@@ -11,22 +13,22 @@ import Contact from "./components/Contact";
 
 function App() {
   return (
-    <div
-      className="app"
-      style={{ backgroundImage: `url(${process.env.PUBLIC_URL}/wallpaper.jpg)` }}
-    >
+    <div className="app">
+      <BackgroundCanvas />
+      <div className="grid-overlay" />
       <Navbar />
-      <Hero />
-      <Resume />
-      <Skills />
-      <Projects />
-      <Experience />
-      <Certifications />
-      <Profiles />
-      <Contact />
-      <footer className="footer">
-        <p>© 2026 Jayanth R · Built with React</p>
-      </footer>
+      <Dock />
+      <main>
+        <Hero />
+        <Resume />
+        <Skills />
+        <Projects />
+        <Experience />
+        <Certifications />
+        <Profiles />
+        <Contact />
+      </main>
+      <footer>&copy; 2026 jayanth_r &middot; built with intent &bull; React & Spring Boot</footer>
     </div>
   );
 }
